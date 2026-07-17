@@ -25,11 +25,8 @@ export default function HeroSection() {
         </div>
       </div>
 
-      {/* Kolom Kanan: Gambar */}
       <div className="flex-1 w-full max-w-sm md:max-w-none relative">
-        {/* Menggunakan tag <img> standar agar lebih aman dan fleksibel tanpa config domain */}
-        <div className="w-full aspect-square rounded-2xl overflow-hidden shadow-md border-4 border-white rotate-2 hover:rotate-0 transition-transform duration-300">
-        <Image 
+        <div className="bg-[#e8dfd1] aspect-square rounded-2xl flex flex-col items-center justify-center text-7xl shadow-inner border-4 border-white rotate-2 hover:rotate-0 transition-transform duration-300 relative overflow-hidden">        <Image 
             src="/mille_creeps.jpg" 
             alt="Mille Crepes" 
             fill
@@ -38,7 +35,6 @@ export default function HeroSection() {
           />
         </div>
         
-        {/* Elemen Dekoratif Tambahan */}
         <div className="absolute -bottom-4 -left-4 w-16 h-16 bg-[#D96C4A] rounded-full opacity-20 blur-xl"></div>
         <div className="absolute -top-4 -right-4 w-24 h-24 bg-white rounded-full opacity-40 blur-xl"></div>
       </div>

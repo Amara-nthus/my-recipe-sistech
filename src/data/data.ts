@@ -3,6 +3,7 @@ export interface Recipe {
   title: string;
   category: string;
   containsAllergen: boolean;
+  imageUrl: string;
   ingredients: string[];
   steps: string[];
 }

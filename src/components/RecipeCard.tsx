@@ -6,7 +6,9 @@ export interface Recipe {
   title: string;
   category: string;
   containsAllergen: boolean;
-  imageUrl?: string;
+  imageUrl: string;
+  ingredients?: string[];
+  steps?: string[];
 }
 
 export default function RecipeCard({ recipe }: { recipe: Recipe }) {
